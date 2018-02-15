@@ -1,4 +1,3 @@
-# Call Performing Diagram
 ![](https://github.com/mlarizzate/callcenter/raw/master/doc/CallProcessDiagram.png)
 ## Script
 > title CallCenter<br>
