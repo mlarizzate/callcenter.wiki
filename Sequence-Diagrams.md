@@ -15,3 +15,5 @@
 > note right of Dispatcher: Runs Agent Thread<br>
 > note right of Agent: Attends Customer Call<br>
 > note right of Agent: AgentStatus = Available<br>
+
+Diagram Performed in https://www.websequencediagrams.com/
