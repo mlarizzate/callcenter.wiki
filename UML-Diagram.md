@@ -1,3 +1,5 @@
+![](https://github.com/mlarizzate/callcenter/raw/master/doc/umlDiagram.png)
+
 > [Agent|agentStatus:AgentStatus;incomingCalls;attendedCalls|delegateCustomer();getAgentType():AgentType ] <br>
 > [Agent]->[enum AgentStatus|AVAILABLE;BUSY]<br>
 > [OperatorAgent]<br>
