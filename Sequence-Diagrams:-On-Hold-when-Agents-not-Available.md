@@ -1,5 +1,5 @@
 ## Script
-
+![](https://github.com/mlarizzate/callcenter/raw/master/doc/OnHoldCallWhenNotAvailableAgent.png)
 > title CallCenter<br>
 > Customer -> Dispatcher: Call<br>
 > note right of Dispatcher: Add to CallsQueue<br>
