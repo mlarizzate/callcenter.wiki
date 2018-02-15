@@ -21,3 +21,5 @@
 > [Dispatcher]<>1-customerCalls 0..*>[Customer]<br>
 > [Dispatcher]<>1-agents 0..*>[OnHoldIVR]<br>
 > [Dispatcher]->[enum RejectReason|CENTRAL_OVERLOAD; UNAVAILABLE_AGENTS; OTHER_REASON]<br>
+
+Diagram Performed: https://yuml.me/diagram/scruffy/class/draw
